@@ -48,7 +48,7 @@ window.SITE = {
     shopLink: "https://example.com/shop",
     heading: "COMING SOON",
     text: [
-      "Hello I am Bikesh Karki. I am unc. [contact me](#contact-me) page.",
+      "Hello I am Bikesh Karki. I am gen z. [contact me](#contact-me) page.",
       "Over time I’ll post write-ups of the things I make here, along with answers to the questions I get most under my videos."
     ],
     warning: "seriously, these projects can hurt you, so watch the videos and don’t copy them",
